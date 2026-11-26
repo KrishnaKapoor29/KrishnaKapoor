@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="title desc">
+<title id="title">Krishna K monogram</title><desc id="desc">Geometric cyan and blue K monogram on a deep navy background.</desc>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#00E5FF"/><stop offset="1" stop-color="#2563EB"/></linearGradient></defs>
+<rect width="256" height="256" rx="42" fill="#070B14"/>
+<path d="M54 42h30v75l76-75h42l-83 83 87 89h-43l-79-79v79H54z" fill="none" stroke="url(#g)" stroke-width="13" stroke-linejoin="round"/>
+<path d="M35 218h186" stroke="#00E5FF" stroke-width="3" opacity=".55"/>
+<circle cx="207" cy="43" r="5" fill="#00E5FF"/><circle cx="35" cy="43" r="4" fill="#2563EB"/>
+</svg>
